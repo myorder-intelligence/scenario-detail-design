@@ -58,3 +58,7 @@ python3 -B -m unittest discover -s skills/scenario-detail-design/scripts -p 'tes
 
 The layers and test levels follow Toby Clemson,
 [Testing Strategies in a Microservice Architecture](https://martinfowler.com/articles/microservice-testing/).
+
+## Licence
+
+[MIT](LICENSE)
