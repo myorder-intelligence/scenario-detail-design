@@ -48,6 +48,26 @@ python3 skills/scenario-detail-design/scripts/issues.py check <design-dir>     #
 python3 skills/scenario-detail-design/scripts/issues.py preview <design-dir>   # render every issue; no network
 ```
 
+## Learn the method
+
+**Slides:** [`slides/`](slides/) is a course of 78 slides in English and Thai, with speaker notes, for teaching the ideas behind the
+skill.
+
+**Videos:** nine short episodes in Thai, with Thai subtitles you can turn on. The voice is a computer copy of the author's
+voice.
+
+| | Episode | In English | Length |
+|---|---|---|---|
+| 1 | [หนึ่งวินาทีที่ทีมเข้าใจไม่ตรงกัน](https://github.com/myorder-intelligence/scenario-detail-design/releases/download/videos-v1/episode-1.th.mp4) | The one second we disagree about | 2:38 |
+| 2 | [แบ่งงาน](https://github.com/myorder-intelligence/scenario-detail-design/releases/download/videos-v1/episode-2.th.mp4) | Cut the work | 2:15 |
+| 3 | [ตกลงกันก่อน](https://github.com/myorder-intelligence/scenario-detail-design/releases/download/videos-v1/episode-3.th.mp4) | Agree first | 2:13 |
+| 4 | [ข้อมูลก่อนโค้ด](https://github.com/myorder-intelligence/scenario-detail-design/releases/download/videos-v1/episode-4.th.mp4) | Data before code | 4:03 |
+| 5 | [บอกสิ่งที่ยังไม่รู้](https://github.com/myorder-intelligence/scenario-detail-design/releases/download/videos-v1/episode-5.th.mp4) | Say what you don't know | 1:54 |
+| 6 | [เบื้องหลัง: เล็กและมีเทสต์](https://github.com/myorder-intelligence/scenario-detail-design/releases/download/videos-v1/episode-6.th.mp4) | Behind the scenes: small and tested | 2:59 |
+| 7 | [เบื้องหลัง: รวมบ่อยและเฝ้าดู](https://github.com/myorder-intelligence/scenario-detail-design/releases/download/videos-v1/episode-7.th.mp4) | Behind the scenes: joined and watched | 2:02 |
+| 8 | [มองไปข้างหน้า](https://github.com/myorder-intelligence/scenario-detail-design/releases/download/videos-v1/episode-8.th.mp4) | Looking ahead | 2:00 |
+| 9 | [ลงมือใช้](https://github.com/myorder-intelligence/scenario-detail-design/releases/download/videos-v1/episode-9.th.mp4) | Use it | 2:11 |
+
 ## Tests
 
 ```bash

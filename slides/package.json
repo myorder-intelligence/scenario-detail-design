@@ -1,0 +1,13 @@
+{
+  "name": "plan-one-path-at-a-time",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "en": "slidev slides.en.md --open",
+    "th": "slidev slides.th.md --open --port 3031",
+    "build": "slidev build slides.en.md --base ./ --router-mode hash --out dist/en && slidev build slides.th.md --base ./ --router-mode hash --out dist/th"
+  },
+  "dependencies": {
+    "@slidev/cli": "53.5.2"
+  }
+}
